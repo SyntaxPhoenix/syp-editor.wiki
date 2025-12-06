@@ -8,5 +8,5 @@ In addition the wrapper takes apart the nasty setup-process of setting up the bu
 * [Basic Setup](url)
 * [Toolbar-Items](url)
 * [Presets](url)
-* [Icons](url)
+* [Icons](https://github.com/SyntaxPhoenix/syp-editor/wiki/Icons)
 * [Extensions](url)
