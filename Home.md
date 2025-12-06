@@ -4,7 +4,7 @@ SYP-Editor is an wrapper with a toolbar for [@tiptap](https://github.com/ueberdo
 In addition the wrapper takes apart the nasty setup-process of setting up the buttons and actions for tiptap.
 
 ## Table of contents
-* [Installation of SYP-Editor](url)
+* [Installation of SYP-Editor](https://github.com/SyntaxPhoenix/syp-editor/wiki/Installation-of-SYP%E2%80%90Editor)
 * [Basic Setup](url)
 * [Default Toolbar-Items](url)
 * [Presets](url)
