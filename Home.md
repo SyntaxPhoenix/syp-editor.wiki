@@ -5,7 +5,7 @@ In addition the wrapper takes apart the nasty setup-process of setting up the bu
 
 ## Table of contents
 * [Installation of SYP-Editor](https://github.com/SyntaxPhoenix/syp-editor/wiki/Installation-of-SYP%E2%80%90Editor)
-* [Basic Setup](url)
+* [Setup](https://github.com/SyntaxPhoenix/syp-editor/wiki/Setup)
 * [Toolbar-Items](url)
 * [Presets](url)
 * [Icons](https://github.com/SyntaxPhoenix/syp-editor/wiki/Icons)
