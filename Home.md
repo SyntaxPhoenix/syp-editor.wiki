@@ -1,1 +1,12 @@
-Welcome to the syp-editor wiki!
+# SYP-Editor
+SYP-Editor is an wrapper with a toolbar for [@tiptap](https://github.com/ueberdosis/tiptap). This project was created, as the default simple template from [@tiptap](https://github.com/ueberdosis/tiptap) needs React as dependency. Our goal was to create a very lightweight editor, therefore we have created a dynamic, yet extendable wrapper-component with a toolbar to make tiptap usable without the need of React.
+
+In addition the wrapper takes apart the nasty setup-process of setting up the buttons and actions for tiptap.
+
+## Table of contents
+* [Installation of SYP-Editor](url)
+* [Basic Setup](url)
+* [Default Toolbar-Items](url)
+* [Presets](url)
+* [Icons](url)
+* [Extensions](url)
