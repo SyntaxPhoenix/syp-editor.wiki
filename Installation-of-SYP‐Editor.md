@@ -14,5 +14,5 @@ Installation of SYP-Editor is fairly simple.
 
    Currently **syp-editor** just offers [fontawesome](https://github.com/FortAwesome/Font-Awesome) in Version 5 as icon-provider. More about icon-providers is described over [here](url).
 3. Setup SYP-Editor
-   You're now ready to go, you can setup syp-editor now. A guide for the setup is over [here](url).
+   You're now ready to go, you can setup syp-editor now. A guide for the setup is over [here](https://github.com/SyntaxPhoenix/syp-editor/wiki/Icons).
 
