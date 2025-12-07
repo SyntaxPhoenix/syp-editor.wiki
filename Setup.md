@@ -211,6 +211,35 @@ Consists of a list of additional preset-providers. For more information look at 
 Consists of a list of additional element-extensions. SypEditor already delivers the `SypEditorLinkExtension`, which can be added to the list, if links should be used. For more information look at [element-extensions]()
 
 ### Toolbar-Configuration
-The section `configuration` 
+The section `configuration` holds the toolbar-configuration and is the main-section of the configuration.<br>
+It consists of an array of `ToolbarItems`, some of those even having subelements, like the group or dropdown-element.<br>
+<br>
+In general the configuration looks like follows:<br>
+```
+configuration: [
+  {
+    type: 'preset',
+    name: 'fontawesome5_redo_undo_group'
+  },
+  {
+    type: 'separator'
+  },
+  {
+    type: 'group',
+    elements: [
+      {
+        type: 'preset',
+        name: 'fontawesome5_heading_dropdown'
+      },
+      {
+        type: 'preset',
+        name: 'fontawesome5_list_dropdown'
+      }
+    ]
+  },
+]
+```
+
+A list of all `ToolbarItem`s can be found [here]()
 
 
