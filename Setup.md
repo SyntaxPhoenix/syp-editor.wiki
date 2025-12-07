@@ -212,7 +212,7 @@ Consists of a list of additional element-extensions. SypEditor already delivers 
 
 ### Toolbar-Configuration
 The section `configuration` holds the toolbar-configuration and is the main-section of the configuration.<br>
-It consists of an array of `ToolbarItems`, some of those even having subelements, like the group or dropdown-element.<br>
+It consists of an array of `ConfigurationEntry`s, some of those even having subelements, like the group or dropdown-element. They get rendered to `ToolbarItem`s when loaded<br>
 <br>
 In general the configuration looks like follows:<br>
 ```
