@@ -240,6 +240,9 @@ configuration: [
 ]
 ```
 
-A list of all `ToolbarItem`s can be found [here](https://github.com/SyntaxPhoenix/syp-editor/wiki/Toolbar%E2%80%90Items)
+A list of all `ToolbarItem`s can be found [here](https://github.com/SyntaxPhoenix/syp-editor/wiki/Toolbar%E2%80%90Items).
+
+The configuration can be then combined of multiple `ToolbarItem`s, with `ToolbarItem`s like the dropdown and group multiple sub-elements can be placed in "sub-menus". With the preset-functionallity created sections can get reused. This might be helpful if you want to create a editor for e-mails and a wysiswyg-editor for a blog and want to reuse the toolbar-items. In addition the readymade presets offer a good start and helps reducing the development-time of adding SypEditor to your project.<br>
+**Important Note**: Presets can not be a preset of another preset, as this would add additional performance-impact onto the loading-time. Therefore configurations should be reused within the preset-providers.
 
 
