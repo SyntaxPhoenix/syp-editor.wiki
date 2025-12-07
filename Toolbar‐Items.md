@@ -3,8 +3,10 @@
 
 ## SypEditorButton
 **Type**: `button`<br>
+<br>
 This element is a general button-element. When clicked it will trigger a specific command with arguments. Its active-state is determined when the editor-instance consider its parameter `name` as active.<br>
-Parameters:<br>
+<br>
+**Parameters**:<br>
 <table>
   <thead>
     <tr>
@@ -62,7 +64,7 @@ Parameters:<br>
   </tbody>
 </table>
 
-Example:<br>
+**Example**:<br>
 ```javascript
 {
   type: 'button',
