@@ -240,6 +240,6 @@ configuration: [
 ]
 ```
 
-A list of all `ToolbarItem`s can be found [here]()
+A list of all `ToolbarItem`s can be found [here](https://github.com/SyntaxPhoenix/syp-editor/wiki/Toolbar%E2%80%90Items)
 
 
