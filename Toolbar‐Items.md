@@ -227,3 +227,104 @@ This element is a divider-element and just adds a vertical line. It can be used 
   type: 'separator'
 }
 ```
+
+## Included Extensions
+
+### SypEditorLink
+**Type**: `link`<br>
+<br>
+This elements add a dropout with an input field for a link and a delete-button in this dropout to remove the link. This extension is very focused on adding specifically links and is therefore just included via the `SypEditorLinkExtension`.<br>
+<br>
+To include the extension you need to add following to the syp-editor setup:<br>
+```typescript
+import { SypEditorLinkExtension } from '@syntaxphoenix/syp-editor'
+
+const sypEditor = new SypEditor(
+  element,
+  tiptapEditor,
+  {
+    elementExtensions: [
+      new SypEditorLinkExtension()
+    ],
+    ...
+  }
+);
+```
+<br>
+
+**Parameters**: <br>
+<table>
+  <thead>
+    <tr>
+      <th>Parameter</th>
+      <th>Type</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>text</td>
+      <td>string|null</td>
+      <td>Text inserted into the collapse-button for the dropout</td>
+    </tr>
+    <tr>
+      <td>icon</td>
+      <td>string|null</td>
+      <td>Icon name for icon to be inserted into the collapse-button for the dropout, needs iconProvider in addition</td>
+    </tr>
+    <tr>
+      <td>iconProvider</td>
+      <td>string|null</td>
+      <td>Provider for icon</td>
+    </tr>
+    <tr>
+      <td>iconAttributes</td>
+      <td>any|null</td>
+      <td>Additional attributes for the icon provider when generating the icon</td>
+    </tr>
+    <tr>
+      <td>iconSubmitBtn</td>
+      <td>string|null</td>
+      <td>Icon name for icon to be inserted into the submit-button within dropout, needs iconProvider in addition</td>
+    </tr>
+    <tr>
+      <td>iconProviderSubmitBtn</td>
+      <td>string|null</td>
+      <td>Provider for icon of the submit-button</td>
+    </tr>
+    <tr>
+      <td>iconAttributesSubmitBtn</td>
+      <td>any|null</td>
+      <td>Additional attributes for the icon provider when generating the icon for the submit-button</td>
+    </tr>
+    <tr>
+      <td>iconDeleteBtn</td>
+      <td>string|null</td>
+      <td>Icon name for icon to be inserted into the delete-button within dropout, needs iconProvider in addition</td>
+    </tr>
+    <tr>
+      <td>iconProviderDeleteBtn</td>
+      <td>string|null</td>
+      <td>Provider for icon of the delete-button</td>
+    </tr>
+    <tr>
+      <td>iconAttributesDeleteBtn</td>
+      <td>any|null</td>
+      <td>Additional attributes for the icon provider when generating the icon for the delete-button</td>
+    </tr>
+  </tbody>
+</table>
+
+**Example**: <br>
+```typescript
+({
+  type: 'link',
+  icon: 'link',
+  iconProvider: 'fontawesome5',
+  iconSubmitBtn: 'paper-plane',
+  iconProviderSubmitBtn: 'fontawesome5',
+  iconDeleteBtn: 'trash',
+  iconProviderDeleteBtn: 'fontawesome5'
+} as LinkConfigurationEntry)
+```
+**Note**: With pure Javascript you won't need to cast your entries and can use just json-objects.
