@@ -154,6 +154,18 @@ const sypEditor = new SypEditor(
 );
 ```
 
+For styling you also need to include the css/scss-files.<br>
+<br>
+For **scss**:
+```scss
+  @import '~@syntaxphoenix/syp-editor/scss/editor.scss';
+```
+
+For **css**:
+```css
+  import '~@syntaxphoenix/syp-editor/dist/editor.min.css';
+```
+
 ## Setup
 The setup of **SypEditor** consists of three parameters:<br>
 <table>
