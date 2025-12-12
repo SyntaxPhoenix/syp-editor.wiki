@@ -1,7 +1,11 @@
 # Toolbar-Items
-`ToolbarItem`s are a central key in **SypEditor**. Initially they are `ConfigurationEntry`s and are later rendered into `ToolbarItem`s, which are used internally. This section should give a short overview of all types of `ToolbarItem`s, that are avilable.
+`ToolbarItem`s are a central key in **SypEditor**. Initially they are `ConfigurationEntry`s and are later rendered into `ToolbarItem`s, which are used internally. This section should give a short overview of all types of `ToolbarItem`s, that are available.
+Please note: There might be more `ToolbarItem`s via extensions, that are added. The section **Included extensions** will only list the shipped extensions within syp-editor, which are not loaded out of the box.
 
-## SypEditorButton
+## Default ToolbarItems
+The default ToolbarItems, can be used without loading a single extension. They are the central functionality of syp-editor and are therefor automatically loaded.
+
+### SypEditorButton
 **Type**: `button`<br>
 <br>
 This element is a general button-element. When clicked it will trigger a specific command with arguments. Its active-state is determined when the editor-instance consider its parameter `name` as active.<br>
@@ -65,8 +69,8 @@ This element is a general button-element. When clicked it will trigger a specifi
 </table>
 
 **Example**:<br>
-```javascript
-{
+```typescript
+({
   type: 'button',
   icon: 'h4',
   iconProvider: 'fontawesome5',
@@ -75,5 +79,151 @@ This element is a general button-element. When clicked it will trigger a specifi
   attributes: { level: 4 },
   command: 'toggleHeading',
   argument: { level: 4 }
+} as ButtonConfigurationEntry)
+```
+**Note**: With pure Javascript you won't need to cast your entries and can use just json-objects.
+
+### SypEditorDropdown
+**Type**: `dropdown`<br>
+<br>
+This element is a dropdown-element. When clicked it will collapse and show the item within it. You can only put buttons or non collapseable items into it. Dropdown-elements therefore can't contain other dropdowns or groups.<br>
+<br>
+**Parameters**:<br>
+<table>
+  <thead>
+    <tr>
+      <th>Parameter</th>
+      <th>Type</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>text</td>
+      <td>string|null</td>
+      <td>Text inserted into the dropdown collapse button</td>
+    </tr>
+    <tr>
+      <td>icon</td>
+      <td>string|null</td>
+      <td>Icon name for icon to be inserted into the dropdown collapse button, needs iconProvider in addition</td>
+    </tr>
+    <tr>
+      <td>iconProvider</td>
+      <td>string|null</td>
+      <td>Provider for icon</td>
+    </tr>
+    <tr>
+      <td>iconAttributes</td>
+      <td>any|null</td>
+      <td>Additional attributes for the icon provider when generating the icon</td>
+    </tr>
+    <tr>
+      <td>elements</td>
+      <td>ConfigurationEntry[]</td>
+      <td>List with ConfigurationEntries, which will be displayed within the collapsed dropdown.</td>
+    </tr>
+  </tbody>
+</table>
+
+**Example**:<br>
+```typescript
+new DropdownConfigurationEntry(
+  [
+    ({
+      type: 'button',
+      icon: 'h1',
+      iconProvider: 'fontawesome5',
+      text: 'Heading 1',
+      name: 'heading',
+      attributes: { level: 1 },
+      command: 'toggleHeading',
+      argument: { level: 1 }
+    } as ButtonConfigurationEntry),
+    ({
+      type: 'button',
+      icon: 'h2',
+      iconProvider: 'fontawesome5',
+      text: 'Heading 2',
+      name: 'heading',
+      attributes: { level: 2 },
+      command: 'toggleHeading',
+      argument: { level: 2 }
+    } as ButtonConfigurationEntry),
+    ({
+      type: 'button',
+      icon: 'h3',
+      iconProvider: 'fontawesome5',
+      text: 'Heading 3',
+      name: 'heading',
+      attributes: { level: 3 },
+      command: 'toggleHeading',
+      argument: { level: 3 }
+    } as ButtonConfigurationEntry),
+  ],
+  null,
+  'heading',
+  'fontawesome5'
+)
+```
+**Note**: With pure Javascript you won't need to cast your entries and can use just json-objects.
+
+### SypEditorGroup
+**Type**: `group`<br>
+<br>
+This element is a group-element and combines multiple elements into a group. Group elements will get rendered via css as a group and wont break apart in the responsive design. If the last element would overlap all elements in the group would go onto the next line.<br>
+<br>
+**Parameters**:<br>
+<table>
+  <thead>
+    <tr>
+      <th>Parameter</th>
+      <th>Type</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>elements</td>
+      <td>ConfigurationEntry[]</td>
+      <td>List with ConfigurationEntries, which will be displayed within the group. Groups can't contain other groups.</td>
+    </tr>
+  </tbody>
+</table>
+
+**Example**:<br>
+```typescript
+new GroupConfigurationEntry(
+  [
+    ({
+      type: 'button',
+      icon: 'undo',
+      iconProvider: 'fontawesome5',
+      name: 'undo',
+      command: 'undo',
+      disable: true
+    } as ButtonConfigurationEntry),
+    ({
+      type: 'button',
+      icon: 'redo',
+      iconProvider: 'fontawesome5',
+      name: 'redo',
+      command: 'redo',
+      disable: true
+    } as ButtonConfigurationEntry)
+  ]
+)
+```
+**Note**: With pure Javascript you won't need to cast your entries and can use just json-objects.
+
+### SypEditorSeparator
+**Type**: `group`<br>
+<br>
+This element is a divider-element and just adds a vertical line. It can be used between groups to divide them from each other. The separator can't handle any actions.<br>
+<br>
+**Example**:<br>
+```typescript
+{
+  type: 'separator'
 }
 ```
